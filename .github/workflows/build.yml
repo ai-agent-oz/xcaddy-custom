@@ -2,7 +2,7 @@ name: Build Custom Caddy
 
 on:
   schedule:
-    - cron: '0 4 * * 1'
+    - cron: '0 4 * * 1,4'
   push:
     branches:
       - main
