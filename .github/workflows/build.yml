@@ -36,4 +36,4 @@ jobs:
           push: true
           pull: true
           no-cache: true
-          tags: ghcr.io/${{ github.repository_owner }}/caddy-custom:latest
+          tags: ghcr.io/${{ github.repository_owner }}/xcaddy-custom:latest
