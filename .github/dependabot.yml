@@ -12,3 +12,7 @@ updates:
       interval: "daily"
     cooldown:
       default-days: 3
+    groups:
+      caddy:
+        patterns:
+          - "caddy"
